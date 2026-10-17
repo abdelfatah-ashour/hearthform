@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" role="img" aria-label="A reading corner with a lounge chair, side table and floor lamp beside an arched window">
+<rect width="480" height="600" fill="#E4D9C3"/>
+<path d="M150 372 V210 A90 90 0 0 1 330 210 V372 Z" fill="#F4EEE2"/>
+<path d="M240 122 V372 M150 262 H330" stroke="#CDBFA4" stroke-width="5"/>
+<rect x="138" y="370" width="204" height="12" rx="2" fill="#EFE7D7"/>
+<path d="M296 370 h22 l-3 -16 h-16 Z" fill="#C59E6C"/>
+<path d="M307 354 C304 342 298 336 292 334 M307 354 C309 342 315 337 322 336" stroke="#4E5A27" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="0" y="468" width="480" height="132" fill="#CDB995"/>
+<rect x="0" y="462" width="480" height="8" fill="#EFE7D7"/>
+<path d="M172 470 H326 L382 600 H196 Z" fill="#F4EEE2" opacity=".45"/>
+<ellipse cx="240" cy="546" rx="206" ry="38" fill="#4E5A27"/>
+<ellipse cx="240" cy="546" rx="182" ry="29" fill="none" stroke="#D8CBB0" stroke-width="3" opacity=".7"/>
+<g transform="translate(245 203) scale(1.8)"><ellipse cx="100" cy="178" rx="34" ry="5" fill="#2F2A21" opacity=".14"/>
+<rect x="78" y="168" width="44" height="9" rx="4.5" fill="#5C4229"/>
+<rect x="98" y="56" width="4" height="114" fill="#B48E4F"/>
+<ellipse cx="100" cy="66" rx="30" ry="7" fill="#F2E2B8" opacity=".9"/>
+<path d="M72 62 L128 62 L116 22 L84 22 Z" fill="#66702F"/>
+<rect x="72" y="60" width="56" height="4" rx="2" fill="#4E5A27"/>
+<circle cx="100" cy="112" r="3.5" fill="#B48E4F"/></g>
+<g transform="translate(0 210) scale(1.75)"><ellipse cx="100" cy="178" rx="66" ry="5" fill="#2F2A21" opacity=".14"/>
+<path d="M64 112 L56 176" stroke="#5C4229" stroke-width="7" stroke-linecap="round"/>
+<path d="M66 116 L42 40" stroke="#5C4229" stroke-width="6" stroke-linecap="round"/>
+<rect x="-15" y="-42" width="30" height="84" rx="13" transform="translate(60 80) rotate(-17)" fill="#4E5A27"/>
+<rect x="58" y="110" width="96" height="26" rx="12" fill="#66702F"/>
+<path d="M56 104 H156" stroke="#7A5A3A" stroke-width="7" stroke-linecap="round"/>
+<path d="M150 104 L154 176" stroke="#7A5A3A" stroke-width="7" stroke-linecap="round"/>
+<path d="M62 150 H152" stroke="#7A5A3A" stroke-width="4" stroke-linecap="round"/></g>
+<g transform="translate(250 362) scale(0.9)"><ellipse cx="100" cy="178" rx="40" ry="5" fill="#2F2A21" opacity=".14"/>
+<rect x="94" y="98" width="12" height="70" fill="#7A5A3A"/>
+<ellipse cx="100" cy="171" rx="30" ry="6" fill="#5C4229"/>
+<path d="M44 92 V98 A56 10 0 0 0 156 98 V92 Z" fill="#A9814F"/>
+<ellipse cx="100" cy="92" rx="56" ry="10" fill="#C59E6C"/>
+<rect x="80" y="82" width="36" height="7" rx="1.5" fill="#66702F"/>
+<rect x="84" y="75" width="28" height="7" rx="1.5" fill="#D8CBB0"/>
+<path d="M126 90 C120 88 119 78 124 74 H134 C139 78 138 88 132 90 Z" fill="#4E5A27"/></g>
+
+</svg>

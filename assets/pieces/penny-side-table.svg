@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="penny side table"><ellipse cx="100" cy="178" rx="40" ry="5" fill="#2F2A21" opacity=".14"/>
+<rect x="94" y="98" width="12" height="70" fill="#7A5A3A"/>
+<ellipse cx="100" cy="171" rx="30" ry="6" fill="#5C4229"/>
+<path d="M44 92 V98 A56 10 0 0 0 156 98 V92 Z" fill="#A9814F"/>
+<ellipse cx="100" cy="92" rx="56" ry="10" fill="#C59E6C"/>
+<rect x="80" y="82" width="36" height="7" rx="1.5" fill="#66702F"/>
+<rect x="84" y="75" width="28" height="7" rx="1.5" fill="#D8CBB0"/>
+<path d="M126 90 C120 88 119 78 124 74 H134 C139 78 138 88 132 90 Z" fill="#4E5A27"/>
+</svg>

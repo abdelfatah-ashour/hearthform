@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="pitch stool"><ellipse cx="100" cy="178" rx="40" ry="5" fill="#2F2A21" opacity=".14"/>
+<path d="M100 96 V172" stroke="#5C4229" stroke-width="6" stroke-linecap="round"/>
+<ellipse cx="100" cy="142" rx="33" ry="6" fill="none" stroke="#7A5A3A" stroke-width="4"/>
+<path d="M74 94 L62 176" stroke="#7A5A3A" stroke-width="6" stroke-linecap="round"/>
+<path d="M126 94 L138 176" stroke="#7A5A3A" stroke-width="6" stroke-linecap="round"/>
+<path d="M60 84 V92 A40 10 0 0 0 140 92 V84 Z" fill="#A9814F"/>
+<ellipse cx="100" cy="84" rx="40" ry="10" fill="#C59E6C"/>
+</svg>

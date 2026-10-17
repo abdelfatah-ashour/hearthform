@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="sill sideboard"><ellipse cx="100" cy="178" rx="84" ry="5" fill="#2F2A21" opacity=".14"/>
+<defs><pattern id="ribs" width="6" height="10" patternUnits="userSpaceOnUse"><rect width="3" height="10" fill="#6A4E32"/></pattern></defs>
+<rect x="28" y="154" width="6" height="22" rx="2" fill="#5C4229"/><rect x="166" y="154" width="6" height="22" rx="2" fill="#5C4229"/>
+<rect x="18" y="84" width="164" height="72" rx="4" fill="#7A5A3A"/>
+<rect x="24" y="90" width="48" height="60" fill="#8E6B47"/><rect x="24" y="90" width="48" height="60" fill="url(#ribs)"/>
+<rect x="76" y="90" width="48" height="60" fill="#8E6B47"/><rect x="76" y="90" width="48" height="60" fill="url(#ribs)"/>
+<rect x="128" y="90" width="48" height="60" fill="#8E6B47"/><rect x="128" y="90" width="48" height="60" fill="url(#ribs)"/>
+<rect x="66" y="112" width="3" height="16" rx="1.5" fill="#B48E4F"/><rect x="118" y="112" width="3" height="16" rx="1.5" fill="#B48E4F"/>
+<rect x="131" y="112" width="3" height="16" rx="1.5" fill="#B48E4F"/>
+<rect x="36" y="76" width="40" height="8" rx="1.5" fill="#D8CBB0"/><rect x="40" y="69" width="34" height="7" rx="1.5" fill="#66702F"/>
+<path d="M140 84 C130 82 128 66 136 58 L135 50 H151 L150 58 C158 66 156 82 146 84 Z" fill="#66702F"/>
+</svg>

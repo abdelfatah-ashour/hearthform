@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="fold lounge chair"><ellipse cx="100" cy="178" rx="66" ry="5" fill="#2F2A21" opacity=".14"/>
+<path d="M64 112 L56 176" stroke="#5C4229" stroke-width="7" stroke-linecap="round"/>
+<path d="M66 116 L42 40" stroke="#5C4229" stroke-width="6" stroke-linecap="round"/>
+<rect x="-15" y="-42" width="30" height="84" rx="13" transform="translate(60 80) rotate(-17)" fill="#4E5A27"/>
+<rect x="58" y="110" width="96" height="26" rx="12" fill="#66702F"/>
+<path d="M56 104 H156" stroke="#7A5A3A" stroke-width="7" stroke-linecap="round"/>
+<path d="M150 104 L154 176" stroke="#7A5A3A" stroke-width="7" stroke-linecap="round"/>
+<path d="M62 150 H152" stroke="#7A5A3A" stroke-width="4" stroke-linecap="round"/>
+</svg>

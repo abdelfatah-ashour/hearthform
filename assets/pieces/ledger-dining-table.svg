@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="ledger dining table"><ellipse cx="100" cy="178" rx="86" ry="5" fill="#2F2A21" opacity=".14"/>
+<path d="M38 106 H58 L54 172 H42 Z" fill="#A9814F"/>
+<path d="M142 106 H162 L158 172 H146 Z" fill="#A9814F"/>
+<rect x="54" y="146" width="92" height="6" rx="2" fill="#A9814F"/>
+<rect x="30" y="171" width="36" height="6" rx="2" fill="#7A5A3A"/>
+<rect x="134" y="171" width="36" height="6" rx="2" fill="#7A5A3A"/>
+<rect x="14" y="94" width="172" height="10" rx="2" fill="#C59E6C"/>
+<rect x="14" y="102" width="172" height="5" rx="1" fill="#A9814F"/>
+<path d="M96 94 C88 92 86 80 92 72 L91 64 H109 L108 72 C114 80 112 92 104 94 Z" fill="#66702F"/>
+<path d="M100 64 C98 50 92 44 84 40 M100 64 C103 52 110 46 118 44" stroke="#4E5A27" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,78 @@
+// Hearthform catalogue. Every product, maker and price is fictional.
+// Order here is the "Featured" order. Prices are whole US dollars.
+export const catalogue = [
+  {
+    id: "fold-lounge-chair",
+    name: "Fold Lounge Chair",
+    maker: "Alder & Wren",
+    category: "Seating",
+    price: 1240,
+    size: "W 74 × D 80 × H 76 cm",
+    description: "A low ash frame with a reclined back and a wool cushion that zips off for cleaning. The arms are wide enough for a mug.",
+  },
+  {
+    id: "low-tide-sofa",
+    name: "Low Tide Sofa",
+    maker: "Brackwater Upholstery",
+    category: "Seating",
+    price: 3450,
+    size: "W 212 × D 94 × H 72 cm",
+    description: "A deep three-seater in undyed linen. The seat cushions turn over, so they wear evenly for years.",
+  },
+  {
+    id: "ledger-dining-table",
+    name: "Ledger Dining Table",
+    maker: "Coldharbour Joinery",
+    category: "Tables",
+    price: 2180,
+    size: "W 200 × D 90 × H 75 cm",
+    description: "Solid oak on a trestle base with no corner legs in the way. Seats six, or eight if nobody minds elbows.",
+  },
+  {
+    id: "hollis-floor-lamp",
+    name: "Hollis Floor Lamp",
+    maker: "Wickstead Lighting",
+    category: "Lighting",
+    price: 360,
+    size: "Ø 40 × H 158 cm",
+    description: "A brass stem and an olive linen shade. The dimmer sits halfway down, where your hand falls when you sit.",
+  },
+  {
+    id: "ridge-bookshelf",
+    name: "Ridge Bookshelf",
+    maker: "Hollin Cabinetworks",
+    category: "Storage",
+    price: 1560,
+    size: "W 96 × D 34 × H 182 cm",
+    description: "Five walnut shelves, deep enough for art books. One wall bracket keeps it steady.",
+  },
+  {
+    id: "penny-side-table",
+    name: "Penny Side Table",
+    maker: "Alder & Wren",
+    category: "Tables",
+    price: 420,
+    size: "Ø 45 × H 52 cm",
+    description: "A round oak top on a turned walnut stem. Sized for a book, a lamp or a cup of tea.",
+  },
+  {
+    id: "sill-sideboard",
+    name: "Sill Sideboard",
+    maker: "Hollin Cabinetworks",
+    category: "Storage",
+    price: 1890,
+    size: "W 160 × D 45 × H 72 cm",
+    description: "Three ribbed doors over adjustable shelves, brass pulls, and a cable cut-out at the back for a record player.",
+  },
+  {
+    id: "pitch-stool",
+    name: "Pitch Stool",
+    maker: "Coldharbour Joinery",
+    category: "Seating",
+    price: 280,
+    size: "Ø 36 × H 46 cm",
+    description: "Three splayed legs and a ring stretcher, so it sits steady on old floors. Light enough to carry in one hand.",
+  },
+];
+
+export const imageFor = (product) => `assets/pieces/${product.id}.svg`;

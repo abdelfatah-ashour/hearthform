@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Hearthform is a concept storefront for solid-wood furniture and lighting, built to order by small workshops. Products and prices are fictional."
+    />
+    <meta name="theme-color" content="#ede5d5" />
+    <title>Hearthform · Furniture built to order</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#catalogue">Skip to the catalogue</a>
+
+    <header class="masthead">
+      <div class="page masthead__inner">
+        <a class="wordmark" href="#top" aria-label="Hearthform, back to top">
+          <svg class="wordmark__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <path d="M8 26V15a8 8 0 0 1 16 0v11" fill="none" stroke="currentColor" stroke-width="2.6" />
+            <path d="M5 26h22" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" />
+            <path d="M16 24c-3.4-1.6-3.6-5.4-.6-8.8.2 2.4 3.2 3.2 2.8 6-.2 1.4-1 2.4-2.2 2.8z" fill="currentColor" />
+          </svg>
+          <span class="wordmark__name">Hearthform</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav" aria-label="Main">
+          <a href="#catalogue">Catalogue</a>
+          <a href="#rooms">Rooms</a>
+          <a href="#workshops">How we work</a>
+          <a href="#letters">Letters</a>
+        </nav>
+        <button class="bag-button" type="button" aria-label="Bag, 0 items" aria-haspopup="dialog">
+          Bag <span class="bag-button__count" aria-hidden="true">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero page" aria-labelledby="hero-title">
+        <div class="hero__copy">
+          <h1 id="hero-title" class="hero__title">Made for the room you come home to.</h1>
+          <p class="hero__lede">
+            Solid-wood furniture and lighting from five small workshops. Every piece is built to order, carried in by
+            two people, and repairable for as long as you own it.
+          </p>
+          <div class="hero__actions">
+            <a class="button" href="#catalogue">Browse the catalogue</a>
+            <a class="text-link" href="#rooms">See pieces in a room</a>
+          </div>
+        </div>
+        <figure class="hero__scene">
+          <div class="arch arch--hero">
+            <img
+              src="assets/rooms/reading-corner.svg"
+              alt="A reading corner: lounge chair, side table and floor lamp beside an arched window"
+              width="480"
+              height="600"
+            />
+          </div>
+          <figcaption class="scene-caption">
+            <span class="scene-caption__lead">In this corner</span>
+            <span class="scene-caption__pieces">
+              <button type="button" class="text-link" data-quick="fold-lounge-chair">Fold Lounge Chair</button>
+              <button type="button" class="text-link" data-quick="penny-side-table">Penny Side Table</button>
+              <button type="button" class="text-link" data-quick="hollis-floor-lamp">Hollis Floor Lamp</button>
+            </span>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section id="catalogue" class="catalogue page" aria-labelledby="catalogue-title" tabindex="-1">
+        <header class="catalogue__head">
+          <h2 id="catalogue-title" class="section-title">The catalogue</h2>
+          <p class="section-intro">
+            Eight pieces, each made by one workshop. Prices include delivery and setup.
+          </p>
+        </header>
+
+        <div class="catalogue__body">
+          <div class="filters" role="search" aria-label="Filter the catalogue">
+            <div class="field">
+              <label class="field__label" for="catalogue-search">Search the catalogue</label>
+              <input
+                id="catalogue-search"
+                class="input"
+                type="search"
+                placeholder="Name or maker"
+                autocomplete="off"
+              />
+            </div>
+            <div class="field">
+              <span class="field__label" id="category-label">Category</span>
+              <div class="chips" role="group" aria-labelledby="category-label">
+                <button type="button" class="chip" data-category="All" aria-pressed="true">All</button>
+                <button type="button" class="chip" data-category="Seating" aria-pressed="false">Seating</button>
+                <button type="button" class="chip" data-category="Tables" aria-pressed="false">Tables</button>
+                <button type="button" class="chip" data-category="Storage" aria-pressed="false">Storage</button>
+                <button type="button" class="chip" data-category="Lighting" aria-pressed="false">Lighting</button>
+              </div>
+            </div>
+            <div class="field">
+              <label class="field__label" for="catalogue-sort">Sort by</label>
+              <select id="catalogue-sort" class="input select">
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price: low to high</option>
+                <option value="price-desc">Price: high to low</option>
+              </select>
+            </div>
+            <p class="result-count" id="result-count" aria-live="polite">8 pieces</p>
+          </div>
+
+          <div class="catalogue__results">
+            <ul class="pieces" id="pieces" aria-label="Catalogue"></ul>
+            <noscript><p class="empty-state">The catalogue needs JavaScript to show its pieces.</p></noscript>
+            <div class="empty-state" id="catalogue-empty" hidden>
+              <p class="empty-state__title">Nothing matches that search.</p>
+              <p>Try a maker’s name or a single word, like oak or lamp.</p>
+              <button type="button" class="button button--quiet" data-reset-filters>Show every piece</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="rooms" class="rooms page" aria-labelledby="rooms-title">
+        <h2 id="rooms-title" class="section-title">Two rooms, furnished</h2>
+        <div class="rooms__grid">
+          <figure class="room">
+            <div class="arch arch--doorway">
+              <img
+                src="assets/rooms/dining-room.svg"
+                alt="A dining room with a trestle table, two stools and a pendant light"
+                width="560"
+                height="420"
+                loading="lazy"
+              />
+            </div>
+            <figcaption class="room__caption">
+              <h3 class="room__title">A table that seats the whole family</h3>
+              <p>An oak trestle with nothing at the corners, so chairs and stools tuck in from any side.</p>
+              <p class="scene-caption__pieces">
+                <button type="button" class="text-link" data-quick="ledger-dining-table">Ledger Dining Table</button>
+                <button type="button" class="text-link" data-quick="pitch-stool">Pitch Stool</button>
+              </p>
+            </figcaption>
+          </figure>
+          <figure class="room room--offset">
+            <div class="arch arch--doorway">
+              <img
+                src="assets/rooms/living-wall.svg"
+                alt="A living room wall with a ribbed sideboard, a framed print and a tall bookshelf"
+                width="560"
+                height="420"
+                loading="lazy"
+              />
+            </div>
+            <figcaption class="room__caption">
+              <h3 class="room__title">One wall for records, books and everything else</h3>
+              <p>A low sideboard for the things you hide, a tall shelf for the things you don’t.</p>
+              <p class="scene-caption__pieces">
+                <button type="button" class="text-link" data-quick="sill-sideboard">Sill Sideboard</button>
+                <button type="button" class="text-link" data-quick="ridge-bookshelf">Ridge Bookshelf</button>
+              </p>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="workshops" class="workshops page" aria-labelledby="workshops-title">
+        <div class="workshops__intro">
+          <h2 id="workshops-title" class="section-title">Built to order by people we know</h2>
+          <p class="section-intro">
+            We don’t keep a warehouse. When you order, the workshop that designed the piece cuts the wood for it, and
+            we tell you the week it will arrive.
+          </p>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Who makes our furniture</summary>
+            <p>
+              Five workshops within a day’s drive of each other. Alder &amp; Wren and Coldharbour Joinery work in solid
+              wood, Brackwater Upholstery in linen and wool, Hollin Cabinetworks in cabinetry, and Wickstead Lighting in brass.
+            </p>
+          </details>
+          <details>
+            <summary>How long an order takes</summary>
+            <p>Most pieces take six to eight weeks. You get a date when you order, and a message if it moves.</p>
+          </details>
+          <details>
+            <summary>Delivery and setup</summary>
+            <p>Two people carry it in, put it together where you want it, and take the packaging away with them.</p>
+          </details>
+          <details>
+            <summary>Repairs and spare parts</summary>
+            <p>
+              Every piece ships with a parts list. Send a photo of what broke and we’ll post the part or book a repair.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section id="letters" class="letters" aria-labelledby="letters-title">
+        <div class="page letters__inner">
+          <div>
+            <h2 id="letters-title" class="section-title">Letters from the workshops</h2>
+            <p class="section-intro">One email a month: new pieces, what’s on the bench, and nothing else.</p>
+          </div>
+          <form class="letters__form" data-local-form novalidate>
+            <div class="field">
+              <label class="field__label" for="letters-email">Email address</label>
+              <div class="letters__row">
+                <input
+                  id="letters-email"
+                  class="input"
+                  type="email"
+                  name="email"
+                  required
+                  autocomplete="email"
+                  aria-describedby="letters-note letters-error"
+                />
+                <button class="button" type="submit">Sign up</button>
+              </div>
+              <p class="field__error" id="letters-error" hidden></p>
+            </div>
+            <p class="note" id="letters-note">Demo only. Your address isn’t sent or stored.</p>
+            <p class="status" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="colophon">
+      <div class="page colophon__inner">
+        <p class="colophon__brand">Hearthform</p>
+        <p>
+          A concept storefront. The products, makers and prices are fictional, and nothing here is for sale.
+          Illustrations drawn for this site.
+        </p>
+      </div>
+    </footer>
+
+    <dialog id="piece-dialog" class="sheet sheet--piece" aria-labelledby="piece-title">
+      <button type="button" class="close" data-close aria-label="Close">
+        <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 5l10 10M15 5L5 15" /></svg>
+      </button>
+      <div class="sheet--piece__layout">
+        <div class="arch arch--niche">
+          <img id="piece-image" src="assets/pieces/fold-lounge-chair.svg" alt="" width="200" height="200" />
+        </div>
+        <div class="sheet--piece__text">
+          <p class="piece__maker" id="piece-maker"></p>
+          <h2 class="sheet__title" id="piece-title"></h2>
+          <p class="piece__price" id="piece-price"></p>
+          <p class="piece__description" id="piece-description"></p>
+          <p class="piece__size" id="piece-size"></p>
+          <button type="button" class="button button--wide" id="add-to-bag">Add to bag</button>
+          <p class="note">Demo shop. Adding a piece doesn’t reserve it.</p>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog id="bag-dialog" class="sheet sheet--bag" aria-labelledby="bag-title">
+      <div class="sheet--bag__head">
+        <h2 class="sheet__title" id="bag-title">Your bag</h2>
+        <button type="button" class="close" data-close aria-label="Close">
+          <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 5l10 10M15 5L5 15" /></svg>
+        </button>
+      </div>
+      <ul class="bag-lines" id="bag-lines" aria-label="Pieces in your bag"></ul>
+      <div class="empty-state empty-state--bag" id="bag-empty">
+        <p class="empty-state__title">Your bag is empty.</p>
+        <p>Open any piece in the catalogue and choose Add to bag.</p>
+      </div>
+      <div class="sheet--bag__foot">
+        <p class="bag-total"><span>Total, with delivery</span> <span data-testid="bag-total" id="bag-total">$0.00</span></p>
+        <button type="button" class="button button--wide" id="checkout" disabled>Check out</button>
+        <p class="status" id="checkout-status" role="status"></p>
+      </div>
+    </dialog>
+  </body>
+</html>

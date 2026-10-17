@@ -1,0 +1,124 @@
+/* ==========================================================================
+   HEARTHFORM DESIGN TOKENS
+   The single source of truth for colour, type, space, shape, depth, motion,
+   focus and interaction states. Loaded before styles.css, which reads these
+   custom properties and defines no raw colours of its own.
+   Contrast notes are WCAG 2.x ratios against the surface named.
+   ========================================================================== */
+:root {
+  /* ---- Colour: palette ------------------------------------------------- */
+  --color-oat-50: #f7f2e8; /* raised: dialogs, inputs */
+  --color-oat-100: #ede5d5; /* page */
+  --color-oat-200: #e0d5bf; /* sunken: niches, letters band */
+  --color-oat-300: #cdbfa4; /* hairlines, dividers */
+  --color-ink: #2f2a21; /* walnut ink: 12.6:1 on oat-100 */
+  --color-ink-muted: #5f5646; /* 5.7:1 on oat-100, 4.9:1 on oat-200 */
+  --color-olive: #4e5a27; /* the one accent: 6.0:1 on oat-100 */
+  --color-olive-strong: #3c461c; /* accent hover / press */
+  --color-olive-tint: #dfe1c6; /* accent wash for hover on light controls */
+  --color-on-olive: #f7f2e8; /* text on olive: 7.9:1 */
+
+  /* ---- Colour: states -------------------------------------------------- */
+  --color-success: var(--color-olive);
+  --color-error: #9b2f1e; /* 6.0:1 on oat-100 */
+  --color-error-tint: #f1dcd2;
+  --color-disabled-surface: var(--color-oat-200);
+  --color-disabled-ink: var(--color-ink-muted);
+  --color-backdrop: rgb(47 42 33 / 0.55);
+
+  /* ---- Colour: semantic roles ------------------------------------------ */
+  --surface-page: var(--color-oat-100);
+  --surface-raised: var(--color-oat-50);
+  --surface-sunken: var(--color-oat-200);
+  --text: var(--color-ink);
+  --text-muted: var(--color-ink-muted);
+  --accent: var(--color-olive);
+  --accent-hover: var(--color-olive-strong);
+  --on-accent: var(--color-on-olive);
+
+  /* ---- Type ------------------------------------------------------------ */
+  --font-display: "Iowan Old Style", "Palatino Linotype", "URW Palladio L", P052, Palatino, Georgia, serif;
+  --font-ui: Seravek, "Gill Sans Nova", Ubuntu, Calibri, "DejaVu Sans", source-sans-pro, sans-serif;
+  /* Classical scale: 12 / 14 / 16 / 18 / 21 / 24 / 36 / 48 / 72 */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.125rem;
+  --text-lg: 1.3125rem;
+  --text-xl: 1.5rem;
+  --text-2xl: clamp(1.875rem, 1.5rem + 1.2vw, 2.25rem);
+  --text-3xl: clamp(2.25rem, 1.6rem + 2.4vw, 3rem);
+  --text-display: clamp(2.75rem, 1.5rem + 4.6vw, 4.5rem);
+  --leading-tight: 1.05;
+  --leading-snug: 1.25;
+  --leading-body: 1.55;
+  --leading-serif: 1.65;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-bold: 600;
+  --tracking-display: -0.015em;
+  --measure: 62ch;
+
+  /* ---- Space (4px base) ------------------------------------------------ */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-section: clamp(4rem, 2.5rem + 6vw, 8rem);
+  --gutter: clamp(1rem, 0.4rem + 2.6vw, 2.5rem);
+  --page-max: 78rem;
+
+  /* ---- Shape ----------------------------------------------------------- */
+  --radius-s: 4px; /* inputs, small badges */
+  --radius-m: 10px; /* buttons, dialogs */
+  --radius-l: 22px; /* bands */
+  --radius-pill: 999px; /* category chips */
+  --radius-arch: 999px 999px var(--radius-s) var(--radius-s); /* the hearth arch */
+  --radius-doorway: 180px 180px var(--radius-s) var(--radius-s); /* wide arch for room scenes */
+
+  /* ---- Borders & depth ------------------------------------------------- */
+  --border-width: 1px;
+  --border-hair: var(--border-width) solid var(--color-oat-300);
+  --border-control: var(--border-width) solid var(--color-ink-muted);
+  --shadow-raised: 0 1px 0 rgb(47 42 33 / 0.05), 0 24px 48px -24px rgb(47 42 33 / 0.45);
+  --shadow-badge: 0 0 0 2px var(--surface-page);
+
+  /* ---- Motion ---------------------------------------------------------- */
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --duration-fast: 120ms;
+  --duration-base: 220ms;
+  --duration-slow: 900ms;
+  --busy-delay: 350ms; /* demo "working" time for loading states (read by app.js) */
+
+  /* ---- Focus ----------------------------------------------------------- */
+  --focus-width: 3px;
+  --focus-color: var(--color-olive);
+  --focus-offset: 3px;
+  --focus-ring: var(--focus-width) solid var(--focus-color);
+
+  /* ---- Interaction states ---------------------------------------------- */
+  --state-hover-surface: var(--color-olive-tint);
+  --state-hover-niche: var(--color-oat-300);
+  --state-press-scale: 0.97;
+  --state-selected-surface: var(--accent);
+  --state-selected-ink: var(--on-accent);
+  --state-disabled-cursor: not-allowed;
+  --state-loading-cursor: progress;
+  --state-loading-opacity: 0.75;
+  --state-empty-ink: var(--text-muted);
+  --state-error-ink: var(--color-error);
+  --state-error-surface: var(--color-error-tint);
+  --state-success-ink: var(--color-success);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-base: 0ms;
+    --duration-slow: 0ms;
+  }
+}

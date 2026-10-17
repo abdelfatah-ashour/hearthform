@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" role="img" aria-label="A living room wall with a ribbed sideboard, framed print and tall bookshelf">
+<rect width="560" height="420" fill="#DDD2BB"/>
+<rect x="110" y="60" width="140" height="106" rx="3" fill="#7A5A3A"/>
+<rect x="120" y="70" width="120" height="86" fill="#F4EEE2"/>
+<path d="M150 156 V124 A30 30 0 0 1 210 124 V156 Z" fill="#66702F"/>
+<circle cx="220" cy="92" r="9" fill="#C59E6C"/>
+<rect x="0" y="318" width="560" height="102" fill="#C9B48F"/>
+<rect x="0" y="312" width="560" height="8" fill="#EFE7D7"/>
+<g transform="translate(30 76) scale(1.5)"><ellipse cx="100" cy="178" rx="84" ry="5" fill="#2F2A21" opacity=".14"/>
+<defs><pattern id="ribs" width="6" height="10" patternUnits="userSpaceOnUse"><rect width="3" height="10" fill="#6A4E32"/></pattern></defs>
+<rect x="28" y="154" width="6" height="22" rx="2" fill="#5C4229"/><rect x="166" y="154" width="6" height="22" rx="2" fill="#5C4229"/>
+<rect x="18" y="84" width="164" height="72" rx="4" fill="#7A5A3A"/>
+<rect x="24" y="90" width="48" height="60" fill="#8E6B47"/><rect x="24" y="90" width="48" height="60" fill="url(#ribs)"/>
+<rect x="76" y="90" width="48" height="60" fill="#8E6B47"/><rect x="76" y="90" width="48" height="60" fill="url(#ribs)"/>
+<rect x="128" y="90" width="48" height="60" fill="#8E6B47"/><rect x="128" y="90" width="48" height="60" fill="url(#ribs)"/>
+<rect x="66" y="112" width="3" height="16" rx="1.5" fill="#B48E4F"/><rect x="118" y="112" width="3" height="16" rx="1.5" fill="#B48E4F"/>
+<rect x="131" y="112" width="3" height="16" rx="1.5" fill="#B48E4F"/>
+<rect x="36" y="76" width="40" height="8" rx="1.5" fill="#D8CBB0"/><rect x="40" y="69" width="34" height="7" rx="1.5" fill="#66702F"/>
+<path d="M140 84 C130 82 128 66 136 58 L135 50 H151 L150 58 C158 66 156 82 146 84 Z" fill="#66702F"/></g>
+<g transform="translate(290 76) scale(1.5)"><ellipse cx="100" cy="178" rx="52" ry="5" fill="#2F2A21" opacity=".14"/>
+<rect x="56" y="14" width="88" height="162" fill="#E9DFCB"/>
+<rect x="68" y="30" width="8" height="24" fill="#66702F"/><rect x="77" y="26" width="6" height="28" fill="#C4B494"/>
+<rect x="84" y="32" width="9" height="22" fill="#5C4229"/>
+<rect x="-3" y="-13" width="6" height="26" transform="translate(100 42) rotate(14)" fill="#8C9551"/>
+<path d="M118 54 C112 54 110 44 116 38 H130 C136 44 134 54 128 54 Z" fill="#C59E6C"/>
+<rect x="64" y="86" width="44" height="8" fill="#C4B494"/><rect x="68" y="79" width="38" height="7" fill="#66702F"/>
+<circle cx="124" cy="84" r="10" fill="#4E5A27"/>
+<rect x="66" y="108" width="7" height="26" fill="#7A5A3A"/><rect x="74" y="112" width="9" height="22" fill="#D8CBB0"/>
+<rect x="84" y="106" width="6" height="28" fill="#66702F"/><rect x="91" y="110" width="8" height="24" fill="#C4B494"/>
+<rect x="112" y="118" width="22" height="16" rx="3" fill="#C59E6C"/>
+<rect x="64" y="146" width="72" height="24" rx="3" fill="#C4B494"/>
+<rect x="56" y="14" width="6" height="162" fill="#7A5A3A"/><rect x="138" y="14" width="6" height="162" fill="#7A5A3A"/>
+<rect x="56" y="14" width="88" height="6" fill="#7A5A3A"/><rect x="56" y="54" width="88" height="5" fill="#7A5A3A"/>
+<rect x="56" y="94" width="88" height="5" fill="#7A5A3A"/><rect x="56" y="134" width="88" height="5" fill="#7A5A3A"/>
+<rect x="56" y="170" width="88" height="6" fill="#5C4229"/></g>
+
+</svg>
